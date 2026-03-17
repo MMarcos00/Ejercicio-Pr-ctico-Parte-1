@@ -1,0 +1,10 @@
+if (x := 25) {
+    print "asdfg"
+    int y = x + 75
+    variablecorta = 50
+    variablemuyLarga123 = 30
+    asdfgif condicion
+    a >= b
+    c <> d
+    e..f
+}
